@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <!-- Мета-тег для адаптивности: масштабируем страницу под ширину экрана -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Приглашение на свадьбу Александра и Виктории">
+    <title>Юсуф & Ситора — Приглашение на свадьбу</title>
+
+    <!-- Подключаем красивые шрифты Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Great Vibes — рукописный шрифт для имён -->
+    <!-- Cormorant Garamond — элегантный serif для заголовков -->
+    <!-- Montserrat — чистый sans-serif для основного текста -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Подключаем файл стилей -->
+    <link rel="stylesheet" href="styles.css">
+    <audio src="djaz.mp3" autoplay loop></audio>
+
+</head>
+<body>
+
+    <!-- ============================================ -->
+    <!-- КОНТЕЙНЕР ДЛЯ АНИМИРОВАННЫХ ЛЕПЕСТКОВ      -->
+    <!-- Лепестки создаются динамически через JS     -->
+    <!-- ============================================ -->
+    <div id="petals-container" aria-hidden="true"></div>
+
+    <!-- ============================================ -->
+    <!-- СЕКЦИЯ 1: HERO — Главный экран              -->
+    <!-- ============================================ -->
+    <section class="hero" id="hero">
+        <div class="hero__content">
+            <p class="hero__subtitle fade-in">Мы решили сказать "ДА"</p>
+            <h1 class="hero__title fade-in">
+                <span class="hero__name">Юсуф</span>
+                <span class="hero__amp">&</span>
+                <span class="hero__name">Ситора</span>
+            </h1>
+            <div class="hero__divider fade-in">
+                <span class="hero__heart">♥</span>
+            </div>
+            <p class="hero__date fade-in">18 · 07 · 2026</p>
+            <a href="#countdown" class="hero__cta fade-in">Открыть приглашение</a>
+        </div>
+
+        <!-- Декоративные элементы по углам -->
+        <div class="hero__corner hero__corner--tl"></div>
+        <div class="hero__corner hero__corner--tr"></div>
+        <div class="hero__corner hero__corner--bl"></div>
+        <div class="hero__corner hero__corner--br"></div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- СЕКЦИЯ 2: ОБРАТНЫЙ ОТСЧЁТ                   -->
+    <!-- ============================================ -->
+    <section class="countdown" id="countdown">
+        <h2 class="section-title">До нашего дня осталось</h2>
+        <div class="countdown__grid">
+            <div class="countdown__item">
+                <span class="countdown__number" id="days">00</span>
+                <span class="countdown__label">дней</span>
+            </div>
+            <div class="countdown__item">
+                <span class="countdown__number" id="hours">00</span>
+                <span class="countdown__label">часов</span>
+            </div>
+            <div class="countdown__item">
+                <span class="countdown__number" id="minutes">00</span>
+                <span class="countdown__label">минут</span>
+            </div>
+            <div class="countdown__item">
+                <span class="countdown__number" id="seconds">00</span>
+                <span class="countdown__label">секунд</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- СЕКЦИЯ 3: ИСТОРИЯ ЛЮБВИ (ТАЙМЛАЙН)          -->
+    <!-- ============================================ -->
+    <section class="story" id="story">
+        <h2 class="section-title">Наша история</h2>
+        <div class="timeline">
+            <div class="timeline__item">
+                <div class="timeline__dot"></div>
+                <div class="timeline__content">
+                    <span class="timeline__date">Май 2021</span>
+                    <h3>Первая встреча</h3>
+                    <p>Мы встретились случайно около школы. Один взгляд — и мы уже не могли оторваться друг от друга.</p>
+                </div>
+            </div>
+            <div class="timeline__item">
+                <div class="timeline__dot"></div>
+                <div class="timeline__content">
+                    <span class="timeline__date">Июль 2021</span>
+                    <h3>Первое свидание</h3>
+                    <p>Прогулка по набережной Сирдарё, мороженое и разговоры до самого рассвета. Тогда мы поняли — это не просто симпатия.</p>
+                </div>
+            </div>
+            <div class="timeline__item">
+                <div class="timeline__dot"></div>
+                <div class="timeline__content">
+                    <span class="timeline__date">Февраль 2026</span>
+                    <h3>Предложение</h3>
+                    <p>На том самом месте первого свидания прозвучал главный вопрос. И, конечно, ответ был "ДА!" 💍</p>
+                </div>
+            </div>
+            <div class="timeline__item">
+                <div class="timeline__dot"></div>
+                <div class="timeline__content">
+                    <span class="timeline__date">18.07.2026</span>
+                    <h3>Наша свадьба</h3>
+                    <p>И вот мы приглашаем вас разделить с нами самый счастливый день нашей жизни!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <section class="invitation" id="invitation">
+        <div class="container">
+            <div class="invitation-card reveal">
+                <!-- Декоративная рамка -->
+                <div class="card-border"></div>
+
+                <div class="invitation-header">
+                    <span class="invitation-ornament">❀</span>
+                    <h2>Дорогие гости!</h2>
+                    <span class="invitation-ornament">❀</span>
+                </div>
+
+                <div class="invitation-body">
+                    <p>
+                        С огромной радостью и трепетом в сердце<br>
+                        мы приглашаем вас стать частью нашего <strong>самого важного дня</strong>.
+                    </p>
+
+                    <p>
+                        В этот день два сердца, две судьбы и две вселенной<br>
+                        <em>сольются в одну</em> — навсегда.
+                    </p>
+
+                    <div class="invitation-quote">
+                        «Любовь — это не просто смотреть друг на друга,<br>
+                        это смотреть в одном направлении»
+                    </div>
+
+                    <p>
+                        Мы будем счастливы видеть вас среди наших гостей,<br>
+                        чтобы разделить с вами эту <strong>магию</strong> и <strong>нежность</strong>.
+                    </p>
+
+                    <p class="invitation-sign">
+                        С любовью,<br>
+                        <span class="sign-names">Юсуф & Ситора</span>
+                    </p>
+                </div>
+
+                <!-- Декоративный разделитель -->
+                <div class="invitation-divider">
+                    <span>✦</span>
+                    <span>✦</span>
+                    <span>✦</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- СЕКЦИЯ 4: ДЕТАЛИ МЕРОПРИЯТИЯ                -->
+    <!-- ============================================ -->
+    <section class="details" id="details">
+        <h2 class="section-title">Детали торжества</h2>
+        <div class="details__grid">
+            <div class="details__card">
+                <div class="details__icon">🥂</div>
+                <h3>Банкет</h3>
+                <p class="details__time">18.07.2026 в 19:00</p>
+                <p>городок Хамида Алиева<br>Ресторан "Шамс"</p>
+            </div>
+            <div class="details__card">
+                <div class="details__icon">🎶</div>
+                <h3>Вечерняя программа</h3>
+                <p class="details__time">18.07.2026 в 19:30</p>
+                <p>Живая музыка, танцы<br>и веселье до утра</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- СЕКЦИЯ 5: ДРЕСС-КОД                         -->
+    <!-- ============================================ -->
+    <section class="dresscode" id="dresscode">
+        <h2 class="section-title">Дресс-код</h2>
+        <p class="dresscode__text">
+            Мы будем рады, если вы поддержите цветовую палитру нашего торжества
+        </p>
+        <div class="dresscode__palette">
+            <div class="dresscode__color" style="background:#E8D5C4" title="Пудровый"></div>
+            <div class="dresscode__color" style="background:#C9A88C" title="Бежевый"></div>
+            <div class="dresscode__color" style="background:#A8B5A0" title="Шалфейный"></div>
+            <div class="dresscode__color" style="background:#D4B896" title="Золотистый"></div>
+            <div class="dresscode__color" style="background:#F5E6D3" title="Кремовый"></div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- СЕКЦИЯ 6: RSVP ФОРМА                        -->
+    <!-- ============================================ -->
+    <section class="rsvp" id="rsvp">
+        <h2 class="section-title">Подтвердите присутствие</h2>
+        <p class="rsvp__subtitle">Пожалуйста, дайте нам знать до 15 июля 2026</p>
+
+        <form class="rsvp__form" id="rsvpForm">
+            <div class="form-group">
+                <label for="name">Ваше имя</label>
+                <input type="text" id="name" name="name" required placeholder="Как к вам обращаться?">
+            </div>
+
+            <div class="form-group">
+                <label>Вы придёте?</label>
+                <div class="radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="attendance" value="yes" required>
+                        <span>С радостью приду!</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="attendance" value="no">
+                        <span>К сожалению, не смогу</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="guests">Количество гостей</label>
+                <select id="guests" name="guests">
+                    <option value="1">1 человек</option>
+                    <option value="2">2 человека</option>
+                    <option value="3">3 человека</option>
+                    <option value="4">4 человека</option>
+                    <option value="5">5 человека</option>
+                    <option value="6">6 человека</option>
+                    <option value="7">7 человека</option>
+                    <option value="8">8 человека</option>
+                    <option value="9">9 человека</option>
+                    <option value="10">10 человека</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="wishes">Пожелания или аллергии</label>
+                <textarea id="wishes" name="wishes" rows="3" placeholder="Расскажите, если есть предпочтения в еде..."></textarea>
+            </div>
+
+            <button type="submit" class="rsvp__button">Отправить ответ</button>
+        </form>
+
+        <!-- Модальное окно благодарности -->
+        <div class="modal" id="thankYouModal">
+            <div class="modal__content">
+                <span class="modal__close" id="modalClose">&times;</span>
+                <div class="modal__icon">💌</div>
+                <h3>Спасибо за ваш ответ!</h3>
+                <p>Мы с нетерпением ждём встречи с вами!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ФУТЕР                                       -->
+    <!-- ============================================ -->
+    <footer class="footer">
+        <p>С любовью, Юсуф & Ситора</p>
+        <p class="footer__date">18.07.2026</p>
+    </footer>
+
+    <!-- Подключаем скрипт -->
+     <script>
+  window.addEventListener('click', () => {
+    const audio = document.querySelector('audio');
+    if (audio) {
+      audio.play().catch(error => console.log("Автозапуск заблокирован браузером"));
+    }
+  }, { once: true }); // Сработает только один раз при первом клике
+</script>
+
+    <script src="script.js"></script>
+</body>
+</html>
